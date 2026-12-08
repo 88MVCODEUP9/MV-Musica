@@ -58,7 +58,7 @@ Sua **coleção pessoal**: todas as músicas importadas ou baixadas aparecem aqu
 
 **Arquivo salvo**
 
-<img src="CAPA/screenshot-04.png" width="300" alt="Pasta musicas/ no explorador de arquivos mostrando o MP3 baixado com capa em miniatura — 7 Minutoz GUERREIRO Tai Lung (Kung Fu Panda).mp3">
+<img src="CAPA/screenshot-04.png" alt="Pasta musicas/ no explorador de arquivos mostrando o MP3 baixado com capa em miniatura — 7 Minutoz GUERREIRO Tai Lung (Kung Fu Panda).mp3">
 
 O MP3 baixado aparece na pasta **`musicas/`** do projeto com capa em miniatura — pronto para usar em qualquer player ou transferir para outro dispositivo.
 
