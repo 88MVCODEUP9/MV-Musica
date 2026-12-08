@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_elevated">#161E38</color>
+    <color name="accent_primary">#2F6BFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9FAACE</color>
+    <color name="text_tertiary">#5A6584</color>
+    <color name="ripple">#33FFFFFF</color>
+</resources>

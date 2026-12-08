@@ -1,0 +1,9 @@
+{
+  "name": "mv-musica-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Servidor yt-dlp + FFmpeg para o MV Música Web",
+  "scripts": { "start": "node server.mjs", "test": "node test.mjs" },
+  "engines": { "node": ">=20" }
+}
