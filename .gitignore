@@ -1,0 +1,25 @@
+# Binários do servidor — baixados automaticamente pelo iniciar.sh
+ffmpeg
+ffmpeg.exe
+yt-dlp
+yt-dlp.exe
+
+# Músicas baixadas localmente (podem ser grandes)
+musicas/
+
+# Dependências e artefatos de build
+node_modules/
+server/node_modules/
+_site/
+
+# Variáveis de ambiente com segredos
+.env
+server/.env
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
