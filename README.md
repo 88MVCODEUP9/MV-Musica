@@ -1,4 +1,4 @@
-## [Abrir o app](https://drive.google.com/file/d/1C_E6Rugg0jL3varQQ7T3pSSz1eeeOutK/view?usp=drive_link)
+## [Baixar o app](https://drive.google.com/file/d/1C_E6Rugg0jL3varQQ7T3pSSz1eeeOutK/view?usp=drive_link)
 
 
 <div align="center">
