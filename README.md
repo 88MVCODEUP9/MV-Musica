@@ -8,9 +8,9 @@
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-2F6BFF?style=flat-square&logo=github)](https://88mvcodeup9.github.io/MV-Musica/)
 [![PWA](https://img.shields.io/badge/PWA-instalável-04B45F?style=flat-square)](https://88mvcodeup9.github.io/MV-Musica/)
+[![Versão](https://img.shields.io/badge/versão-3.0.0-9FAACE?style=flat-square)](https://github.com/88mvcodeup9/MV-Musica)
 </div>
 
-[![Versão](https://img.shields.io/badge/versão-3.0.0-9FAACE?style=flat-square)](https://github.com/88mvcodeup9/MV-Musica)
 ---
 
 ## O que é
@@ -52,17 +52,15 @@ Sua **coleção pessoal**: todas as músicas importadas ou baixadas aparecem aqu
 **Player em tela cheia** com capa grande, barra de progresso, controles de repetir faixa, anterior, pausar/tocar, próxima e aleatório. Funciona com a tela bloqueada via Media Session API.
 
 </td>
-<td align="center" width="25%">
+</tr>
+</table>
+<br>
 
 **Arquivo salvo**
 
 <img src="CAPA/screenshot-04.png" width="300" alt="Pasta musicas/ no explorador de arquivos mostrando o MP3 baixado com capa em miniatura — 7 Minutoz GUERREIRO Tai Lung (Kung Fu Panda).mp3">
 
 O MP3 baixado aparece na pasta **`musicas/`** do projeto com capa em miniatura — pronto para usar em qualquer player ou transferir para outro dispositivo.
-
-</td>
-</tr>
-</table>
 
 ---
 
