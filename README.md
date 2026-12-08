@@ -1,3 +1,6 @@
+## [Abrir o app](https://88mvcodeup9.github.io/MV-Musica/)
+
+
 <div align="center">
 
 # 🎵 MV Música
@@ -171,36 +174,3 @@ window.MVM_SERVER = 'https://seu-servidor.com';
 - **Varredura automática do dispositivo** — navegadores não permitem; você escolhe os arquivos manualmente.
 - **Áudio com a tela bloqueada** depende do navegador (iOS Safari tem restrições adicionais).
 - Limpar os dados do site no navegador apaga a biblioteca — use **Salvar** em Meus MP3 para guardar cópias locais.
-
----
-
-## Testes
-
-```bash
-# 21 verificações em Chromium (importar, tocar, playlists, download, service worker…)
-pip install playwright && playwright install chromium
-python3 tests/smoke.py
-
-# Modo nativo (site + servidor na mesma origem)
-python3 tests/e2e_nativo.py
-
-# Site + servidor com yt-dlp falso (sem acessar o YouTube de verdade)
-python3 tests/e2e_youtube.py
-
-# Só o servidor (validação, CORS, token, limites)
-cd server && node test.mjs
-```
-
----
-
-## Backup do código original
-
-`_original-android/` contém o código-fonte Kotlin intacto do app Android 3.0.0. O APK (253 MB) não foi incluído por passar do limite de 100 MB por arquivo do GitHub; ele está no seu `CODIGOFONTE_V3.zip`.
-
----
-
-<div align="center">
-
-Feito com ♥ · [Abrir o app](https://88mvcodeup9.github.io/MV-Musica/)
-
-</div>
