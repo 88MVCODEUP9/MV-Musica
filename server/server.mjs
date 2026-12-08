@@ -2,7 +2,7 @@
 import http from 'node:http';
 import { spawn } from 'node:child_process';
 import { mkdtemp, readdir, stat, rm, mkdir, copyFile } from 'node:fs/promises';
-import { createReadStream, existsSync } from 'node:fs';
+import { createReadStream, existsSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
@@ -10,6 +10,10 @@ import path from 'node:path';
 const env = process.env;
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.resolve(HERE, '..');
 const exe = n => [n, n + '.exe'].map(f => path.join(ROOT, f)).find(existsSync);
+function cookiesFromEnv(content) {
+  try { const f = path.join(tmpdir(), 'mvm-cookies.txt'); writeFileSync(f, content.replace(/\\n/g, '\n'), { mode: 0o600 }); return f; }
+  catch (e) { console.error('[cookies]', e.message); return ''; }
+}
 export const CFG = {
   port: +env.PORT || 8787,
   host: env.HOST || '0.0.0.0',
@@ -24,7 +28,7 @@ export const CFG = {
   maxFileMB: +env.MAX_FILE_MB || 120,
   ratePerHour: +env.RATE_PER_HOUR || 30,            // por IP
   timeoutMs: (+env.TIMEOUT_SECONDS || 300) * 1000,
-  cookies: env.YTDLP_COOKIES || '',                 // caminho de cookies.txt (opcional)
+  cookies: env.YTDLP_COOKIES || (env.YTDLP_COOKIES_CONTENT ? cookiesFromEnv(env.YTDLP_COOKIES_CONTENT) : ''), // caminho de cookies.txt, ou o conteúdo dele em YTDLP_COOKIES_CONTENT
   jsRuntime: env.YTDLP_JS_RUNTIME ?? 'node',        // YouTube exige um runtime JS no yt-dlp recente
   trustProxy: env.TRUST_PROXY === '1',
 };
